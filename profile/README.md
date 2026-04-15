@@ -16,5 +16,5 @@ LABA 홈페이지: https://laba.co.kr/
 
 ---
 
-## LABA 멤버들에게
-> 자세한 협업 규칙은 [협업 구조 및 철학](../docs/HY-LABA_GitHub_협업구조_및_철학.md)을 참고하세요.
+## 새로 오는 LABA 멤버들에게
+> 자세한 협업 규칙은 [협업 구조 및 철학](../docs/HY-LABA_new_generation_onboarding_guide.md)을 참고하세요.

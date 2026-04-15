@@ -23,7 +23,7 @@ HY-LABA (Organization)
 │
 └── project-LABA_nth-team
     ├── 멤버: 다음 기수 멤버들
-    └── 연결 레포: project-@ → Admin
+    └── 연결 레포: project-n → Admin
 ```
 
 ### 핵심 구조 요약
@@ -58,6 +58,9 @@ HY-LABA (Organization)
 
 ## 2. 각각의 규칙
 
+### 규칙의 핵심
+- 이 문서의 규칙 모음은 기초적인 가이드라인으로, 기본적으로 모든 규칙은 각각의 기수가 운영하기 편하고 효율적인 방식으로 변경해서 사용을 하는 것을 지향
+
 ### Owner 규칙
 - Organization의 모든 설정 변경은 Owner만 가능
 - 멤버 초대 및 제거는 Owner가 관리
@@ -81,6 +84,7 @@ HY-LABA (Organization)
 - 레포별로 담당 팀을 반드시 연결
 - 모든 레포는 **Public**으로 운영 (Free Plan 정책에 따름 → 아래 참고)
 - 민감한 데이터(API 키, 개인정보 등)는 절대 레포에 포함 금지
+- GitHub Issues는 사용하지 않으며, 작업 관리는 PR과 팀 내 소통으로 진행(우리가 대형 팀 규모가 아니고, 체계적으로 유지보수를 하기가 어려울 것임을 감안)
 
 ---
 
