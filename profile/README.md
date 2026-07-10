@@ -7,12 +7,13 @@ LABA 홈페이지: https://laba.co.kr/
 
 ---
 
-## 프로젝트(추가 필요)
+## 프로젝트
 
 | 팀 | 레포 | 멤버 |
 |----|------|------|
 | project-LABA_4th-team | project_BL_ | 승훈, 승종, 은서, 상윤 |
-| project-LABA_5th-team | LABA5_project_singularity | 성래, 승민, 희승, 인혁, 상윤 |
+| project-LABA_5th-team | Hylion | 성래, 승민, 희승, 인혁, 상윤 |
+| project-LABA_6th-team | laba6_bootcamp | 진영, 시찬, 인선, 정민 |
 
 ---
 
