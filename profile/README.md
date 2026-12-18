@@ -13,7 +13,7 @@ LABA 홈페이지: https://laba.co.kr/
 |----|------|------|
 | LABA_4th | AI_BL_optimization | 승훈, 승종, 은서, 상윤 |
 | LABA_5th | Hylion_robot | 성래, 승민, 희승, 인혁, 상윤 |
-| LABA_6th | laba6_bootcamp | 진영, 시찬, 인선, 정민 |
+| LABA_6th | laba6 toyproject, Mainproject | 진영, 시찬, 인선, 정민 |
 
 ---
 
